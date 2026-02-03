@@ -1,0 +1,26 @@
+{
+    "model_performance": {
+        "mae": 40.359557405910444,
+        "rmse": 50.0897590092323,
+        "r2": 0.4720052905343898
+    },
+    "peak_hours": [
+        12,
+        20,
+        13,
+        5,
+        8,
+        7
+    ],
+    "total_daily_forecast": 5341.58203125,
+    "average_hourly_demand": 222.56591796875,
+    "driver_recommendations": {
+        "base_drivers": 89,
+        "peak_surge_drivers": 159
+    },
+    "key_insights": [
+        "Peak demand occurs between 5:00 and 20:00",
+        "Weather has significant impact: Clear weather increases demand by 1.4%",
+        "Weekend patterns differ significantly from weekdays"
+    ]
+}
